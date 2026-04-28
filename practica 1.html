@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body {
+    background-color: blue
+    color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+  }
+
+  .container {
+    background-color: white;
+    padding: 15px 25px;
+    width: 100%;
+    max-width: 800px;
+    display: flex;
+    align-items: center;
+  }
+
+  /* Hide the default checkbox */
+  .todo-item input[type="checkbox"] {
+    display: none;
+  }
+
+  .todo-item {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 400;
+  }
+
+  /* Custom Circle */
+  .checkmark {
+    height: 20px;
+    width: 20px;
+    border: 2px solid #ccc;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 15px;
+    transition: all 0.2s ease;
+    flex-shrink: 0;
+  }
+
+  /* Hover effect */
+  .todo-item:hover .checkmark {
+    border-color: #999;
+  }
+
+  /* Style when checked (optional) */
+  .todo-item input:checked + .checkmark {
+    background-color: #4CAF50;
+    border-color: #4CAF50;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <label class="todo-item">
+    <input type="checkbox">
+    <span class="checkmark"></span>
+    check box
+  </label>
+</div>
+
+</body>
+</html>
